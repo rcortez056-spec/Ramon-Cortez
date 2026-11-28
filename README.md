@@ -1,5 +1,6 @@
  # Ramon Cortez | AI Systems House
 <p align="center">
+ <a href="https://lnkd.in/p/eZz8xmGp"><img src="https://img.shields.io/badge/outbound--sdr--agent-View%20on%20LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="outbound-sdr-agent"></a>
   <a href="https://github.com/rcortez056-spec"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://campus-sentinel.netlify.app"><img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white" alt="Netlify"></a>
   <a href="https://relevanceai.com/?via=ramon"><img src="https://img.shields.io/badge/Relevance_AI-FF4500?style=flat&logo=ai&logoColor=white" alt="Relevance AI"></a>
