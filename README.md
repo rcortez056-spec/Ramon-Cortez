@@ -1,3 +1,5 @@
+<img src="AI_Architect__Dream_Big.png" width="100%" alt="Ramon Cortez - AI Architect, Dream Big">
+
  # Ramon Cortez | AI Systems House
 <p align="center">
  
