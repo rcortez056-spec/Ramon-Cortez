@@ -174,7 +174,7 @@ An interactive, browser-native 3D simulation that visualizes real-time data pipe
 
 
  
-  ## 🛠️ Production-Ready AI Automation Architecture
+  ## 🛠️ AI Automation Architecture
 
 ### Lead Intelligence Engine
 
