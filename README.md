@@ -199,7 +199,7 @@ A high-impact revenue engine tracking active client acquisition pipelines, autom
  ### 📬 Connect With Me
 # AI Infrastructure: Truth Engine
 ### Tamper-Evident State Ledger & Multi-Agent Orchestration 
-**Sentinel Engine**-Status: Working demo | [View Live Demo](https://sentinel-1-ramon.netlify.app)
+**Sentinel Engine**-Status: Working demo | [View Live Demo](https://rcortez056-spec.github.io/sentinel_guard_engine/)
 
 **Truth Engine Video Demo**-Status: Working demo | [View Live Demo](https://immutable-3-ramon.netlify.app)
 ### 🚀 Agent Architecture Demos
